@@ -72,6 +72,7 @@ They live in `eslint.config.js`, scoped to one file each. Adding one needs a rea
 | Diagrams in posts (steps joined by arrows)      | `<Flow label>` with `<Step name note stage='past'\|'now'\|'next'>` (`app/components/Flow.tsx`) |
 | Body text style                                 | `.body-copy` class (`app/app.css`)                                                             |
 | External links                                  | `ExternalLink`                                                                                 |
+| Links inside MDX (posts and the sealed note)    | `MdxLink`: inline, `/…` stays in the tab, others open a new one                                |
 | Photos in the terminal look                     | `DitheredImage` (algorithm in `app/lib/dither.ts`)                                             |
 | Photos in posts                                 | `<Photo src='<slug>/<name>' alt>`; wrap paragraphs in it to set it beside them; `cover`        |
 | Zoom a post's photos in a modal                 | `PhotoViewer` around the body (`Post.tsx`), fed by `post.photos` from `vite/blog-index.ts`     |
