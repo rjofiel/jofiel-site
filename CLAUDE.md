@@ -176,6 +176,8 @@ They live in `eslint.config.js`, scoped to one file each. Adding one needs a rea
   split of light and dark (silhouettes, something bright on a dark ground), because leaves, grass
   and sky turn to noise.
 - Bilingual text: English first, Spanish right under it in the `Es` MDX component (smaller, grey).
+  Song lyrics are the other way round: the Spanish original first, the English translation under it
+  in `En`, the same component with the other language.
 - One `<h1>` per page; every image has alt text (`aria-label` on canvases).
 
 ## Content and SEO
