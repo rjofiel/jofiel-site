@@ -72,6 +72,7 @@ They live in `eslint.config.js`, scoped to one file each. Adding one needs a rea
 | Diagrams in posts (steps joined by arrows)      | `<Flow label>` with `<Step name note stage='past'\|'now'\|'next'>` (`app/components/Flow.tsx`) |
 | Body text style                                 | `.body-copy` class (`app/app.css`)                                                             |
 | External links                                  | `ExternalLink`                                                                                 |
+| Links inside MDX (posts and the sealed note)    | `MdxLink`: inline, `/…` stays in the tab, others open a new one                                |
 | Photos in the terminal look                     | `DitheredImage` (algorithm in `app/lib/dither.ts`)                                             |
 | Photos in posts                                 | `<Photo src='<slug>/<name>' alt>`; wrap paragraphs in it to set it beside them; `cover`        |
 | Zoom a post's photos in a modal                 | `PhotoViewer` around the body (`Post.tsx`), fed by `post.photos` from `vite/blog-index.ts`     |
@@ -175,6 +176,8 @@ They live in `eslint.config.js`, scoped to one file each. Adding one needs a rea
   split of light and dark (silhouettes, something bright on a dark ground), because leaves, grass
   and sky turn to noise.
 - Bilingual text: English first, Spanish right under it in the `Es` MDX component (smaller, grey).
+  Song lyrics are the other way round: the Spanish original first, the English translation under it
+  in `En`, the same component with the other language.
 - One `<h1>` per page; every image has alt text (`aria-label` on canvases).
 
 ## Content and SEO
