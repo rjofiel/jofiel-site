@@ -107,6 +107,24 @@
       1152
     ]
   },
+  "lacosta/dusk": {
+    "width": 1440,
+    "height": 756,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "lacosta/fog": {
+    "width": 1440,
+    "height": 1920,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
   "lacosta/gin": {
     "width": 1440,
     "height": 1430,
