@@ -258,6 +258,24 @@
       652
     ]
   },
+  "virgo-vibes/citrine": {
+    "width": 1440,
+    "height": 1581,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "virgo-vibes/open-hand": {
+    "width": 1440,
+    "height": 1280,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
   "virgo-vibes/virgo": {
     "width": 1400,
     "height": 1400,
