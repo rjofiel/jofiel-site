@@ -178,6 +178,8 @@ They live in `eslint.config.js`, scoped to one file each. Adding one needs a rea
 - Bilingual text: English first, Spanish right under it in the `Es` MDX component (smaller, grey).
   Song lyrics are the other way round: the Spanish original first, the English translation under it
   in `En`, the same component with the other language.
+  An aside that is not the author's voice (a reading, a reference) goes in `Note`: the same grey
+  style with no language change.
 - One `<h1>` per page; every image has alt text (`aria-label` on canvases).
 
 ## Content and SEO
