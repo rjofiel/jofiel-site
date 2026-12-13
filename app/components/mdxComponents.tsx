@@ -21,5 +21,6 @@ export const mdxComponents: MDXComponents = {
   li: props => <li className='body-copy' {...props} />,
   code: props => <code className='bg-muted px-1 rounded' {...props} />,
   Es: (props: ComponentProps<'div'>) => <Translation lang='es' {...props} />,
-  En: (props: ComponentProps<'div'>) => <Translation lang='en' {...props} />
+  En: (props: ComponentProps<'div'>) => <Translation lang='en' {...props} />,
+  Note: Translation
 };
